@@ -16,9 +16,7 @@ Differing error messages or even lines in stack traces are not listed as incompa
 *   [`os.execute`](os.execute)
 *   [`package.searchpath`](package.searchpath)
 *   [`io.lines`](io.lines)
-*   [`io.read`](io.read)
 *   [`file:lines`](file.lines)
-*   [`file:read`](file.read)
 *   [`pattern matching`](pattern_matching)
 
 ## C API
