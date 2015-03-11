@@ -13,7 +13,7 @@ local function readall( fname, files )
   local file = assert( io.open( fname, "r" ) )
   local contents = file:read( "*a" )
   file:close()
-  return contents:gsub( "%[([^\n]-)%]%(([%w%._]-)%)", function( text, link )
+  return contents:gsub( "%[([^%]%[]-)%]%(([%w%._]-)%)", function( text, link )
     if not files[ link ] then
       files[ link ] = true
       files[ #files+1 ] = link
