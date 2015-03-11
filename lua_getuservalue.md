@@ -7,7 +7,7 @@ and the `package` table for userdata created in C modules loaded via
 `require`). Also, you can only replace the environment of a userdata
 with another table.
 In Lua 5.2 on the other hand, userdata start with `nil` as the initial
-environment. You can set the environment to a table and back to `nil`.
+uservalue. You can set the uservalue to a table and back to `nil`.
 
 To emulate the behavior of Lua 5.2 the compatibility implementation of
 `lua_getuservalue` pushes `nil` onto the Lua stack whenever the
