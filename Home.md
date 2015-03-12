@@ -2,11 +2,11 @@
 
 Compatibility module providing Lua-5.2-style APIs for Lua 5.1.
 
-Some of the functions provided by Compat-5.2 do not provide 100% compatibility with Lua 5.2 due to technical reasons. This page links to specific information about each affected function.
+Some of the functions implemented by Compat-5.2 do not provide 100% compatibility with Lua 5.2 due to technical reasons. This page links to specific information about each affected function.
 
 ## Lua API
 
-Differing error messages or even lines in stack traces are not listed as incompatibilities here.
+Differing error messages or stack traces are not listed as incompatibilities here.
 
 *   [`collectgarbage`](collectgarbage)
 *   [`ipairs`](ipairs)
@@ -17,7 +17,7 @@ Differing error messages or even lines in stack traces are not listed as incompa
 *   [`package.searchpath`](package.searchpath)
 *   [`io.lines`](io.lines)
 *   [`file:lines`](file.lines)
-*   [`pattern matching`](pattern_matching)
+*   [pattern matching](pattern_matching)
 
 ## C API
 
